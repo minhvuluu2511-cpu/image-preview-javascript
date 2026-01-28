@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Preview</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+<h1>Image Preview</h1>
+
+<div id="image">
+    Hover over an image below to display here.
+</div>
+
+<div class="gallery">
+    <img src="https://picsum.photos/300?random=1"
+         alt="Mountain landscape"
+         onmouseover="upDate(this)"
+         onmouseout="undo()">
+
+    <img src="https://picsum.photos/300?random=2"
+         alt="Forest scenery"
+         onmouseover="upDate(this)"
+         onmouseout="undo()">
+
+    <img src="https://picsum.photos/300?random=3"
+         alt="Beach view"
+         onmouseover="upDate(this)"
+         onmouseout="undo()">
+</div>
+
+</body>
+</html>
